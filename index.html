@@ -117,7 +117,7 @@
   .astro { position: absolute; right: -2%; bottom: 6%; font-size: 2.6rem; animation: float 5s ease-in-out infinite; filter: drop-shadow(0 0 12px rgba(96,200,255,.6)); }
   @keyframes float { 0%,100% { transform: translate(0,0) rotate(-8deg); } 50% { transform: translate(-10px,-18px) rotate(8deg); } }
 
-  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; padding-bottom: 72px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding-bottom: 72px; }
   .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px; backdrop-filter: blur(8px); transition: transform .25s, box-shadow .25s; }
   .stat:hover { transform: translateY(-4px); box-shadow: 0 0 28px rgba(59,130,246,.3); }
   .stat b { display: block; font-family: 'Orbitron', sans-serif; font-size: 1.9rem; color: var(--sky); text-shadow: 0 0 16px rgba(96,200,255,.5); }
@@ -201,7 +201,6 @@
     .hero .lead { margin-left: auto; margin-right: auto; }
     .cta { justify-content: center; }
     .orbit-stage { order: -1; width: min(300px, 70vw); }
-    .stats { grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 560px) {
     .wrap { padding: 0 18px; }
@@ -211,6 +210,10 @@
     .timeline { padding-left: 24px; }
     .job::before { left: -24px; }
     section { padding: 56px 0; }
+    .stats { gap: 10px; }
+    .stat { padding: 14px 10px; }
+    .stat b { font-size: 1.4rem; }
+    .stat span { font-size: .62rem; letter-spacing: .06em; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
@@ -258,7 +261,6 @@
     </div>
 
     <div class="stats reveal">
-      <div class="stat"><b>7.95</b><span>CGPA</span></div>
       <div class="stat"><b>2</b><span>Internships</span></div>
       <div class="stat"><b>4</b><span>Projects shipped</span></div>
       <div class="stat"><b>3★</b><span>HackerRank Java</span></div>
@@ -277,7 +279,6 @@
           <div class="univ">Sant Gadge Baba Amravati University</div>
           <div class="edu-meta">
             <span class="pill">Graduated 2026</span>
-            <span class="pill">CGPA 7.95</span>
           </div>
         </div>
       </div>
@@ -306,26 +307,24 @@
       <div class="timeline">
         <article class="panel job reveal">
           <div class="job-head">
-            <div><h3>Web Developer Intern</h3><div class="co">InnoByte Services Pvt. Ltd.</div></div>
+            <div><h3>Software Developer Intern</h3><div class="co">Meta Craftlab Pvt. Ltd.</div></div>
             <div class="date">Jun 2025 – May 2026</div>
           </div>
           <ul>
-            <li>Developed and optimized frontend logic for a client project with 1,000+ daily users</li>
-            <li>Improved UI responsiveness across 10+ pages, reducing load time by 25%</li>
-            <li>Engineered modular ReactJS components and RESTful APIs, enabling a 40% faster development cycle</li>
-            <li>Achieved a 15% improvement in code reusability by modularizing shared components</li>
+            <li>Automated build and deployment of a client web application using a CI/CD pipeline (GitHub Actions), cutting release time by 40% and eliminating manual deployment errors</li>
+            <li>Improved performance by 25% by optimizing API calls on cloud-hosted services</li>
+            <li>Built reusable React components across 10+ pages of an app with 1,000+ daily users</li>
           </ul>
         </article>
         <article class="panel job reveal">
           <div class="job-head">
-            <div><h3>Cloud Intern</h3><div class="co">Meta Craftlab Pvt. Ltd.</div></div>
+            <div><h3>Cloud Intern</h3><div class="co">InnoByte Services Pvt. Ltd.</div></div>
             <div class="date">Jun 2024 – Jul 2024</div>
           </div>
           <ul>
-            <li>Deployed 3+ web applications on AWS using EC2 and S3 services</li>
-            <li>Configured virtual servers, security groups, and environment variables</li>
-            <li>Integrated CI/CD pipelines with Jenkins and GitHub Actions</li>
-            <li>Managed cloud infrastructure supporting 500+ concurrent users</li>
+            <li>Automated the build-to-deploy pipeline with Jenkins and GitHub Actions for infrastructure supporting 500+ users, removing manual steps</li>
+            <li>Deployed and configured 3+ web apps on AWS EC2 across dev and prod environments</li>
+            <li>Monitored EC2 instance health and debugged deployment failures through log analysis and security group fixes</li>
           </ul>
         </article>
       </div>
